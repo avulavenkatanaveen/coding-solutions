@@ -25,7 +25,7 @@ Explnation: Since k is greater than the number of remaining elements, the entire
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T15:29:35.204Z  
+**Submitted:** 2026-12-14T15:29:56.138Z  
 
 ```py
 class Solution:

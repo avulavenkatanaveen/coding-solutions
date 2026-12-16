@@ -62,11 +62,15 @@ One possibility is for the matches to have lasted $4$, $3$, $3$ and $4$ sets, a 
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-16T15:58:18.857Z  
+**Submitted:** 2026-12-16T16:00:40.186Z  
 
 ```py
 # cook your dish here
 n,s=map(int,input().split())
+if s<=4*n:
+    print(0)
+else:
+    print(s-4*n)
 
 ```
 

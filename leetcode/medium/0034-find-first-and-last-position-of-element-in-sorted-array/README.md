@@ -40,17 +40,17 @@ Output: [-1,-1]
 
  **Constraints:** 
 
-- 0 <= nums.length <= 105
-- -109 <= nums[i] <= 109
-- nums is a non-decreasing array.
-- -109 <= target <= 109
+- `0 <= nums.length <= 105`
+- `-109 <= nums[i] <= 109`
+- `nums` is a non-decreasing array.
+- `-109 <= target <= 109`
 
 ## Solution
 
 **Language:** Python  
-**Runtime:** 1 ms (beats 4.34%)  
-**Memory:** 20.1 MB (beats 99.90%)  
-**Submitted:** 2026-10-21T15:54:40.734Z  
+**Runtime:** 1 ms (beats 8.12%)  
+**Memory:** 20.8 MB (beats 18.98%)  
+**Submitted:** 2026-12-22T14:13:10.414Z  
 
 ```py
 class Solution:

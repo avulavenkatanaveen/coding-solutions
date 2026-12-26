@@ -4,7 +4,7 @@
 
 ## Problem
 
-Given the `head` of a sorted linked list,  *delete all duplicates such that each element appears only once*. Return  *the linked list  **sorted**  as well*.
+Given the `head` of a sorted linked list, *delete all duplicates such that each element appears only once*. Return *the linked list **sorted** as well*.
 
  
 
@@ -28,16 +28,16 @@ Output: [1,2,3]
 
  **Constraints:** 
 
-- The number of nodes in the list is in the range [0, 300].
-- -100 <= Node.val <= 100
-- The list is guaranteed to be sorted in ascending order.
+- The number of nodes in the list is in the range `[0, 300]`.
+- `-100 <= Node.val <= 100`
+- The list is guaranteed to be **sorted** in ascending order.
 
 ## Solution
 
 **Language:** Python  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 19.2 MB (beats 70.18%)  
-**Submitted:** 2026-08-18T15:01:28.580Z  
+**Memory:** 19.1 MB (beats 86.02%)  
+**Submitted:** 2026-12-26T05:09:05.549Z  
 
 ```py
 # Definition for singly-linked list.

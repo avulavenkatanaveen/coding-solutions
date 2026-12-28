@@ -39,8 +39,8 @@ Explanation: Since the list has two middle nodes with values 3 and 4, we return 
 
 **Language:** Python  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 19.2 MB (beats 57.53%)  
-**Submitted:** 2026-12-27T11:51:27.424Z  
+**Memory:** 19.3 MB (beats 22.87%)  
+**Submitted:** 2026-12-28T18:17:38.703Z  
 
 ```py
 # Definition for singly-linked list.

@@ -9,8 +9,14 @@ class Solution:
         cur=dummy
         carry=0
         while l1 or l2 or carry:
-            x=l1.val if l1 else 0
-            y=l2.val if l2 else 0
+            if l1 is not None:
+                x=l1.val
+            else:
+                x=0
+            if l2 is not None:
+                y=l2.val
+            else:
+                y=0
             total=x+y+carry
             carry=total//10
             cur.next=ListNode(total%10)
